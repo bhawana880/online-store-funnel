@@ -1,0 +1,8 @@
+/data/*
+!/data/store_data.zip
+!/data/README.md
+/powerbi/data/
+*.db
+results/
+__pycache__/
+STUDY_NOTES.md
