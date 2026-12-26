@@ -61,7 +61,7 @@ The full reasoning, the other three fixes and the test plan are in the [case stu
 | `ab_test.py` | Works out the size and length of the A/B tests |
 | `check_with_pandas.py` | Compares the SQL results with Pandas |
 | `make_dashboard.py` | Prepares the Power BI tables and the web dashboard |
-| `powerbi/` | Power BI dashboard, opens with the data already loaded |
+| `powerbi/Dashboard-1.pbix` | Power BI dashboard, opens with the data already loaded |
 | `dashboard/index.html` | Web version, download it and open it in a browser |
 | `CASE_STUDY.md` | The recommendation and test plan |
 
